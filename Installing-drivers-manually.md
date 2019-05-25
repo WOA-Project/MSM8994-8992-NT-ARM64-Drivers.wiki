@@ -1,4 +1,5 @@
-_For using Qualcomm's ARM64 UEFI firmware (Hapanero only), please go to [Getting Started on Hapanero (Qualcomm UEFI)](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Getting-started-on-Hapanero-(Qualcomm-UEFI))
+_For using Qualcomm's ARM64 UEFI firmware (Hapanero only), please go to [Getting Started on Hapanero (Qualcomm UEFI)](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Getting-started-on-Hapanero-(Qualcomm-UEFI))_
+
 _%drive% corresponds to the drive letter of the main OS partition used for installing Windows 10 on the phone's eMMC._
 
 ### Hapanero EB2 running Lumia950XlPkg:
