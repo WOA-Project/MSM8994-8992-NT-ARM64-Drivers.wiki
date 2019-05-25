@@ -25,18 +25,25 @@ Use diskpart to assign a letter to the EFIESP, and delete the Data partition. En
 
 `Dism /Apply-Image /ImageFile:install.wim /index:<your preferred SKU> /ApplyDir:E:`
 
-_On EB0.5/EB1.x Hapanero devices:_
+#### On EB0.5/EB1.x Hapanero devices:
 
 `dism /Image:E: /Add-Driver /Driver:battmngr-registry\Hapanero /Driver:bootloader-single /Driver:specifics-mmo /Driver:touch-hapanero /Driver:soc-prerelease /Driver:oeminfo-hapaneroeb1 /Driver:graphics-hapanero /Driver:specifics-hapanero /Recurse`
-
-_On EB2.0+ Hapanero devices:_
-
-`dism /Image:E: /Add-Driver /Driver:battmngr-registry\Hapanero /Driver:bootloader-single /Driver:specifics-mmo /Driver:touch-hapanero /Driver:soc-final /Driver:oeminfo-hapaneroeb2 /Driver:specifics-hapanero /Recurse`
 
 `S:`
 
 `cd EFI\Microsoft\Boot`
 
 `bcdedit /store bcd /set {default} numproc 4`
+_On EB0.5/EB1.x Hapanero devices:_
+
+`dism /Image:E: /Add-Driver /Driver:battmngr-registry\Hapanero /Driver:bootloader-single /Driver:specifics-mmo /Driver:touch-hapanero /Driver:soc-prerelease /Driver:oeminfo-hapaneroeb1 /Driver:graphics-hapanero /Driver:specifics-hapanero /Recurse`
+
+#### On EB2.0+ Hapanero devices:
+
+`dism /Image:E: /Add-Driver /Driver:battmngr-registry\Hapanero /Driver:bootloader-single /Driver:specifics-mmo /Driver:touch-hapanero /Driver:soc-final /Driver:oeminfo-hapaneroeb2 /Driver:specifics-hapanero /Recurse`
+
+`S:`
+
+`cd EFI\Microsoft\Boot`
 
 _You can now reboot into Windows 10 desktop ARM64 on your device._
