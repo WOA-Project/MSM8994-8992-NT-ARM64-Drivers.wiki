@@ -1,4 +1,4 @@
-_Use an administrator command prompt when following this guide. This guide is *not* supported on EB2.0 Hapanero devices upwards, use Lumia950XlPkg on those devices._
+_Use an administrator command prompt when following this guide. Using Qualcomm's ARM64 UEFI is *not* recommended on EB2.0 Hapanero devices upwards, please use Lumia950XlPkg on those devices._
 
 ### Flashing instructions
 `cd Supplemental\Hapanero EB1 - ARM64`
