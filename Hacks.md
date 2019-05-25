@@ -1,4 +1,4 @@
-### Hacks done as a part of this project
+### Hacks done as a part of this project:
 
 - PEP on 8994: patched to override an inconsistent RPM MQ clock state error. Otherwise, the device reboots every hour or less.
 
