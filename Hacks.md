@@ -15,3 +15,5 @@ Note that the GPU driver's user-mode component depend on the Visual C++ redistri
 - Cellular: the cellular stack used on Windows 10 Mobile was forward-ported to desktop Windows as a part of this project. msril.sys was patched to workaround SecurityManager issues, and PhoneSvc's running user had to be changed.
 
 - Cellular (on non-prototype devices): RilActivationService is used on devices with halt_subscription set to 1. Otherwise, the subscription doesn't activate.
+
+- EB1: For early-stepping Snapdragon 810 SoCs, qcipa8994 has to be modified. For this purpose, we currently use a 8998 renamed version.
