@@ -6,9 +6,11 @@ _%drive% corresponds to the drive letter of the main OS partition used for insta
 
 ### Snapdragon 810 (MSM8994):
 
-dism /Image:%drive% /Add-Driver /Driver:msm8992-8994 /Driver:msm8994 /Recurse
+`dism /Image:%drive% /Add-Driver /Driver:msm8992-8994 /Driver:msm8994 /Recurse`
 
 ### Snapdragon 808 (MSM8992):
+
+`dism /Image:%drive% /Add-Driver /Driver:msm8992-8994 /Driver:msm8992 /Recurse`
 
 ## Device-specific drivers:
 
