@@ -1,4 +1,4 @@
-_Use an administrator command prompt when following this guide. This guide doesn't apply and is *not* supported on EB2.0 Hapanero devices upwards._
+_Use an administrator command prompt when following this guide. This guide is *not* supported on EB2.0 Hapanero devices upwards, use Lumia950XlPkg on those devices._
 
 ### Flashing instructions
 `cd Supplemental\Hapanero EB1 - ARM64`
@@ -22,9 +22,16 @@ After that, remove the battery and use Camera + Power to get to the Developer Me
 Use diskpart to assign a letter to the EFIESP, and delete the Data partition. Enlarge MainOS until the end of the disk afterwards, and then format it.
 
 ### OS instructions (E: supposed being MainOS enlarged and S: being the EFIESP):
+
 `Dism /Apply-Image /ImageFile:install.wim /index:<your preferred SKU> /ApplyDir:E:`
 
+_On EB0.5/EB1.x Hapanero devices:_
+
 `dism /Image:E: /Add-Driver /Driver:battmngr-registry\Hapanero /Driver:bootloader-single /Driver:specifics-mmo /Driver:touch-hapanero /Driver:soc-prerelease /Driver:oeminfo-hapaneroeb1 /Driver:graphics-hapanero /Driver:specifics-hapanero /Recurse`
+
+_On EB2.0+ Hapanero devices:_
+
+`dism /Image:E: /Add-Driver /Driver:battmngr-registry\Hapanero /Driver:bootloader-single /Driver:specifics-mmo /Driver:touch-hapanero /Driver:soc-final /Driver:oeminfo-hapaneroeb2 /Driver:specifics-hapanero /Recurse`
 
 `S:`
 
