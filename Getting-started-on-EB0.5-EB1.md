@@ -1,6 +1,6 @@
-### Getting started on EB0.5+ Hapanero devices
+## Getting started on EB0.5+ Hapanero devices
 
-## Flashing instructions
+### Flashing instructions
 `cd Supplemental\Hapanero EB1 - ARM64`
 
 `thor2 -mode uefiflash -partitionname SBL1 -partitionimagefile EB1.0-SBL1\SBL1.img`
@@ -21,4 +21,4 @@ After that, remove the battery and use Camera + Power to get to the Developer Me
 
 Use diskpart to assign a letter to the EFIESP, and delete the Data partition. Enlarge MainOS until the end of the disk afterwards, and then format it.
 
-## OS instructions (E: supposed being MainOS enlarged and S: being the EFIESP):
+### OS instructions (E: supposed being MainOS enlarged and S: being the EFIESP):
