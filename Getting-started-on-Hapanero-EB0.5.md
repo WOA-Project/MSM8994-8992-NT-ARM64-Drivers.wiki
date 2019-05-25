@@ -1,4 +1,5 @@
 ## Getting started on EB0.5+ Hapanero devices
+_Use an administrator command prompt when following this guide._
 
 ### Flashing instructions
 `cd Supplemental\Hapanero EB1 - ARM64`
@@ -22,3 +23,12 @@ After that, remove the battery and use Camera + Power to get to the Developer Me
 Use diskpart to assign a letter to the EFIESP, and delete the Data partition. Enlarge MainOS until the end of the disk afterwards, and then format it.
 
 ### OS instructions (E: supposed being MainOS enlarged and S: being the EFIESP):
+`Dism /Apply-Image /ImageFile:install.wim /index:<your preferred SKU> /ApplyDir:E:`
+
+`dism /Image:E: /Add-Driver /Driver:battmngr-registry\Hapanero /Driver:bootloader-single /Driver:specifics-mmo /Driver:touch-hapanero /Driver:soc-prerelease /Driver:oeminfo-hapaneroeb1 /Driver:graphics-hapanero /Driver:specifics-hapanero /Recurse`
+
+`S:`
+
+`cd EFI\Microsoft\Boot`
+
+`bcdedit /store bcd /set {default} numproc 4`
