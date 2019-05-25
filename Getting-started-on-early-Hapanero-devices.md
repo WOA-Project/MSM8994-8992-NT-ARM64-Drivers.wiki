@@ -1,4 +1,3 @@
-## Getting started on EB0.5+ Hapanero devices 
 _Use an administrator command prompt when following this guide. This guide doesn't apply and is *not* supported on EB2.0 Hapanero devices upwards._
 
 ### Flashing instructions
