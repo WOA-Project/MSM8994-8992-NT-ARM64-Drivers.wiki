@@ -5,8 +5,7 @@
 - TrEE: With the UEFI used on this project, NVRAM writing code was patched, to not alter the boot order and as such semi-brick the device.
 _(it's still possible to boot them with thor2 -mode uefiflash -mmosfile <an empty WIM> even in that case, without a reflash)_
 
-- General: Qualcomm drivers included inside Windows 10 Mobile are linked _dynamically_ with the Visual C++ runtime libraries, this isn't a supported use case by default.
-Note that the GPU driver's user-mode component depend on the Visual C++ redistribuables for Visual Studio 2013 for instance.
+- General: Qualcomm drivers included inside Windows 10 Mobile are linked _dynamically_ with the Visual C++ runtime libraries, this isn't a supported use case by default on desktop.
 
 ### GPU:
 
