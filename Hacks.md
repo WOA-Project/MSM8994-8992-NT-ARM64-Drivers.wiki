@@ -10,7 +10,9 @@ Note that the GPU driver's user-mode component depend on the Visual C++ redistri
 
 - GPU: ACPI tables were patched in the UEFI used as a part of the project to not consider the Adreno GPU as a VGA-compatible device. This allows skipping WHQL checks.
 
-- Cellular: the cellular stack used on Windows 10 Mobile was forward-ported to desktop Windows as a part of this project. msril.sys was patched to workaround SecurityManager issues, and PhoneSvc's running user had to be changed.
+- Cellular: the cellular stack used on Windows 10 Mobile was forward-ported to desktop Windows as a part of this project. msril.sys was patched to workaround SecurityManager issues
+
+- Cellular: PhoneSvc's running user had to be changed. To maintain this change across build updates, a service was written expressly for that purpose.
 
 - Cellular (on non-prototype devices): RilActivationService is used on devices with halt_subscription set to 1. Otherwise, the subscription doesn't activate.
 
