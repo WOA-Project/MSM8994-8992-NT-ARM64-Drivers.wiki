@@ -1,1 +1,1 @@
-Welcome to the MSM8994-8992-NT-ARM64-Drivers wiki!
+Welcome to the drivers wiki for 64-bit Windows 10 on Qualcomm Snapdragon 808/810 devices.
