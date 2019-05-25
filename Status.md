@@ -1,4 +1,4 @@
-###Hapanero (Any revision):
+### Hapanero (Any revision):
 
 Fingerprint reader (missing drivers)
 Cameras (missing drivers)
@@ -7,7 +7,8 @@ Audio volume control for Speakers (stuck at 100%)
 Vibration motor
 x86 DirectX support is missing.
 FM Radio
-###Cityman:
+
+### Cityman:
 
 Iris biometric sensor (missing drivers)
 Cameras (missing drivers)
@@ -18,7 +19,7 @@ HDMI out via USB-C
 x86 DirectX support is missing.
 FM Radio
 
-###Talkman:
+### Talkman:
 
 PEP (root cause of every difference with other devices right now)
 GPU
