@@ -1,10 +1,5 @@
+_For using Qualcomm's ARM64 UEFI firmware (Hapanero only), please go to [Getting Started on Hapanero (Qualcomm UEFI)](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Getting-started-on-Hapanero-(Qualcomm-UEFI))
 _%drive% corresponds to the drive letter of the main OS partition used for installing Windows 10 on the phone's eMMC._
-
-### Hapanero EB0.5/1.x running QcomPkg:
-dism /Image:%drive% /Add-Driver /Driver:battmngr-acpi /Driver:bootloader-single /Driver:specifics-mmo /Driver:touch-hapanero /Driver:soc-prerelease /Driver:oeminfo-hapaneroeb1 /Driver:specifics-hapanero /Recurse
-
-### Hapanero EB2 running QcomPkg:
-dism /Image:%drive% /Add-Driver /Driver:battmngr-acpi /Driver:bootloader-single /Driver:specifics-mmo /Driver:touch-hapanero /Driver:soc-final /Driver:oeminfo-hapaneroeb2 /Driver:specifics-hapanero /Recurse
 
 ### Hapanero EB2 running Lumia950XlPkg:
 dism /Image:%drive% /Add-Driver /Driver:battmngr-registry\Hapanero /Driver:bootloader-dual /Driver:specifics-mmo /Driver:touch-hapanero /Driver:soc-final /Driver:oeminfo-hapaneroeb2 /Driver:graphics-hapanero /Driver:specifics-hapanero /Recurse
