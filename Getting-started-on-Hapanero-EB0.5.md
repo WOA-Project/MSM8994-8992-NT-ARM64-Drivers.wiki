@@ -1,5 +1,5 @@
-## Getting started on EB0.5+ Hapanero devices
-_Use an administrator command prompt when following this guide._
+## Getting started on EB0.5+ Hapanero devices 
+_Use an administrator command prompt when following this guide. This guide doesn't apply and is *not* supported on EB2.0 Hapanero devices upwards._
 
 ### Flashing instructions
 `cd Supplemental\Hapanero EB1 - ARM64`
@@ -32,3 +32,5 @@ Use diskpart to assign a letter to the EFIESP, and delete the Data partition. En
 `cd EFI\Microsoft\Boot`
 
 `bcdedit /store bcd /set {default} numproc 4`
+
+_You can now reboot into Windows 10 desktop ARM64 on your device._
