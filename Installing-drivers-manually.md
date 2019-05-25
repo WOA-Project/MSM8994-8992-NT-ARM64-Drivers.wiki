@@ -1,5 +1,3 @@
-## Installation notes
-
 _%drive% corresponds to the drive letter of the main OS partition used for installing Windows 10 on the phone's eMMC._
 
 ### Hapanero EB0.5/1.x running QcomPkg:
