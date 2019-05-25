@@ -1,7 +1,7 @@
 _Use an administrator command prompt when following this guide. Using Qualcomm's ARM64 UEFI is *not* recommended on EB2.0 Hapanero devices upwards, please use Lumia950XlPkg on those devices._
 
 ### Flashing instructions
-`cd Supplemental\Hapanero EB1 - ARM64`
+`cd Supplemental\Qualcomm UEFI`
 
 `thor2 -mode uefiflash -partitionname SBL1 -partitionimagefile EB1.0-SBL1\SBL1.img`
 
