@@ -1,6 +1,4 @@
-Hacks done as a part of this project
-====================================
-(currently incomplete list)
+### Hacks done as a part of this project
 
 - PEP on 8994: patched to override an inconsistent RPM MQ clock state error. Otherwise, the device reboots every hour or less.
 
@@ -17,3 +15,5 @@ Note that the GPU driver's user-mode component depend on the Visual C++ redistri
 - Cellular (on non-prototype devices): RilActivationService is used on devices with halt_subscription set to 1. Otherwise, the subscription doesn't activate.
 
 - EB1: For early-stepping Snapdragon 810 SoCs, qcipa8994 has to be modified. For this purpose, we currently use a 8998 renamed version.
+
+- EB1: The Cortex-A57 cluster is disabled because of erratas that make the OS crash in late stages of booting.
