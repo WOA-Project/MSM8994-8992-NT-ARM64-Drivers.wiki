@@ -1,5 +1,7 @@
 _Use an administrator command prompt when following this guide. Using Qualcomm's ARM64 UEFI is *not* recommended on EB2.0 Hapanero devices upwards, please use Lumia950XlPkg on those devices._
 
+**This UEFI firmware does NOT have the proper display configurations for Cityman devices, DO NOT use it there. You've been warned.**
+
 ### Flashing instructions
 `cd Supplemental\Qualcomm UEFI`
 
