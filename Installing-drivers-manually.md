@@ -2,6 +2,16 @@ _For using Qualcomm's ARM64 UEFI firmware (Hapanero only), please go to [Getting
 
 _%drive% corresponds to the drive letter of the main OS partition used for installing Windows 10 on the phone's eMMC._
 
+## SoC-specific drivers:
+
+### Snapdragon 810 (MSM8994):
+
+dism /Image:%drive% /Add-Driver /Driver:msm8992-8994 /Driver:msm8994 /Recurse
+
+### Snapdragon 808 (MSM8992):
+
+## Device-specific drivers:
+
 ### Hapanero EB2 running Lumia950XlPkg:
 dism /Image:%drive% /Add-Driver /Driver:battmngr-registry\Hapanero /Driver:bootloader-dual /Driver:specifics-mmo /Driver:touch-hapanero /Driver:soc-final /Driver:oeminfo-hapaneroeb2 /Driver:graphics-hapanero /Driver:specifics-hapanero /Recurse
 
