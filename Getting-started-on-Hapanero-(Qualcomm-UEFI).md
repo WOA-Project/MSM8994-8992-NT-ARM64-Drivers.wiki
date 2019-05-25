@@ -39,4 +39,4 @@ Use diskpart to assign a letter to the EFIESP, and delete the Data partition. En
 
 `dism /Image:E: /Add-Driver /Driver:configurations\battmngr-registry\Hapanero /Driver:configurations\bootloader-single /Driver:configurations\specifics-mmo /Driver:configurations\touch-hapanero /Driver:configurations\soc-final /Driver:configurations\oeminfo-hapaneroeb2 /Driver:configurations\specifics-hapanero /Driver:msm8992-8994 /Driver:msm8994 /Recurse`
 
-_You can now reboot into Windows 10 desktop ARM64 on your device._
+You can now reboot into Windows 10 desktop ARM64 on your device.
