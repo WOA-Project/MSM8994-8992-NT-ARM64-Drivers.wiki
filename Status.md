@@ -55,15 +55,28 @@
 
 ### Talkman:
 
-- PEP (root cause of every difference with other devices right now)
-- GPU
-- Iris biometric sensor (missing drivers)
-- Cameras (missing drivers)
-- Any kind of sensor (except ALS)
-- Audio
-- Microphones
-- Vibration motor
-- WLAN (requires PEP)
-- HDMI out via USB-C
-- Cellular
-- FM Radio
+| Feature | Details | Working state |
+|--|--|--|
+| Touch | 5 fingers max, right click support | Working |
+| GPS | Requires an internet connection to download maps data on first run | Working |
+| eMMC | All brands including Samsung, runs at HS400 speeds | Working |
+| Battery | Charging, readings | Working |
+| Side buttons | Volume control, lock/unlock/power off, camera | Working |
+| Connected standby | S0 Network connected state | Working |
+| SoC Cores | All 6 cores | Working |
+| Display panel | No brightness control, no color accuracy | Partially working |
+| WLAN | WiFi 2.4Ghz and 5Ghz, no PEP | Not working |
+| Miracast | Receiving content, projecting content, no PEP | Not working |
+| Bluetooth | No UART, no PEP | Not working |
+| NFC | Reading, writing | Not working |
+| SD Card slot |  | Not working |
+| Cellular | No subsys, no PEP | Not working |
+| GPU | No PEP | Not working |
+| Audio | No subsys, no PEP | Not working |
+| USB C | No PEP | Not working |
+| HDMI out | Requires USB C to be working | Not working |
+| Sensors | Gyrometer, Accelerometer, Ambient light sensor | Not working |
+| Cameras | No drivers | Not working |
+| Iris scanner | No drivers | Not working |
+| Vibration motor |  | Not working |
+| FM Radio |  | Not working |
