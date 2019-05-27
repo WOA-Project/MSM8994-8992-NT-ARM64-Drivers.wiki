@@ -15,7 +15,7 @@
 | WLAN | WiFi 2.4Ghz and 5Ghz | Working |
 | Touch | 5 fingers max, right click support | Working |
 | GPS | Requires an internet connection to download maps data on first run | Working |
-| Miracast | Recieving content, projecting content, may not work with some OEM laptops and receivers like on mobile | Working |
+| Miracast | Receiving content, projecting content, may not work with some OEM laptops and receivers like on mobile | Working |
 | Bluetooth | Random disconnections may happen, Windows issue | Working |
 | NFC | Reading, writing | Working |
 | SD Card slot |  | Working |
