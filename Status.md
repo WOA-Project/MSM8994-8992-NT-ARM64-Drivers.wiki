@@ -13,7 +13,7 @@
 | Battery | Charging, readings | Working |
 | Side buttons | Volume control, lock/unlock/power off, camera | Working |
 | Connected standby | S0 Network connected state | Working |
-| SoC Cores | All 8 cores | Working |
+| SoC Cores | All 8 cores except on prerelease SoCs, where the Cortex-A57 cluster isn't usable. | Working |
 | Display panel | Brightness control, color accuracy | Working |
 | USB | Plug detection, USB host/guest | Working |
 | Cellular | Data, Texts  and Calls working for all supported bands, dual sim devices may have issues with APNs | Working |
