@@ -29,7 +29,7 @@ Use diskpart to assign a letter to the EFIESP, and delete the Data partition. En
 
 #### On EB0.5/EB1.x Hapanero devices:
 
-`dism /Image:E: /Add-Driver /Driver:configurations\battmngr-registry\Hapanero /Driver:configurations\bootloader-single /Driver:configurations\specifics-mmo /Driver:configurations\touch-hapanero /Driver:configurations\soc-prerelease /Driver:configurations\oeminfo-hapaneroeb1 /Driver:configurations\graphics-hapanero /Driver:configurations\specifics-hapanero /Driver:msm8992-8994 /Driver:msm8994 /Recurse`
+`dism /Image:E: /Add-Driver /Driver:configurations\battmngr-registry\Hapanero /Driver:configurations\bootloader-single /Driver:configurations\specifics-mmo /Driver:configurations\touch-hapanero /Driver:configurations\soc-prerelease /Driver:configurations\oeminfo-hapaneroeb1 /Driver:configurations\graphics-hapanero /Driver:configurations\specifics-hapanero /Driver:msm8992-8994 /Driver:msm8994 /Driver:configurations\nfc-mmo /Recurse`
 
 `S:`
 
@@ -39,6 +39,6 @@ Use diskpart to assign a letter to the EFIESP, and delete the Data partition. En
 
 #### On EB2.0+ Hapanero devices:
 
-`dism /Image:E: /Add-Driver /Driver:configurations\battmngr-registry\Hapanero /Driver:configurations\bootloader-single /Driver:configurations\specifics-mmo /Driver:configurations\touch-hapanero /Driver:configurations\soc-final /Driver:configurations\oeminfo-hapaneroeb2 /Driver:configurations\specifics-hapanero /Driver:msm8992-8994 /Driver:msm8994 /Recurse`
+`dism /Image:E: /Add-Driver /Driver:configurations\battmngr-registry\Hapanero /Driver:configurations\bootloader-single /Driver:configurations\specifics-mmo /Driver:configurations\touch-hapanero /Driver:configurations\soc-final /Driver:configurations\oeminfo-hapaneroeb2 /Driver:configurations\specifics-hapanero /Driver:msm8992-8994 /Driver:msm8994 /Driver:configurations\nfc-mmo /Recurse`
 
 You can now reboot into Windows 10 desktop ARM64 on your device.
