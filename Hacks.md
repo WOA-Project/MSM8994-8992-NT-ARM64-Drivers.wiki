@@ -2,6 +2,8 @@
 
 - PEP on 8994: patched to override an inconsistent RPM MQ clock state error. Otherwise, the device reboots every hour or less.
 
+- PEP on 8992: extensive binary patching, starting from SocInfo.
+
 - TrEE: With the UEFI used on this project, NVRAM writing code was patched, to not alter the boot order and as such semi-brick the device.
 _(it's still possible to boot them with thor2 -mode uefiflash -mmosfile <an empty WIM> even in that case, without a reflash)_
 
