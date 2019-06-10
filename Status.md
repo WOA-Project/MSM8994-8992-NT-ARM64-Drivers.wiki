@@ -17,10 +17,10 @@
 | Display panel | Brightness control, color accuracy | Working |
 | USB | Plug detection, USB host/guest | Working |
 | Cellular | Data, Texts  and Calls working for all supported bands, dual sim devices may have issues with APNs | Working |
-| GPU | ARM64, ARM32 Direct X support only for now | Partially working |
+| GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | Audio | Speaker volume is locked to 100%, some output frequencies do not play | Partially working |
 | Sensors | Gyrometer, Accelerometer, Ambient light sensor | Not working |
-| Cameras | No drivers | Not working |
+| Cameras | No drivers available currently.| Not working |
 | Fingerprint scanner | No drivers | Not working |
 | Vibration motor |  | Not working |
 | FM Radio |  | Not working |
@@ -43,12 +43,12 @@
 | SoC Cores | All 8 cores | Working |
 | Display panel | Brightness control, color accuracy | Working |
 | Cellular | Data, Texts  and Calls working for all supported bands, dual sim devices may have issues with APNs | Working |
-| GPU | ARM64, ARM32 Direct X support only for now | Partially working |
+| GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | Audio | Speaker volume is locked to 100%, some output frequencies do not play | Partially working |
 | USB C | Requires manual VBus Enable in the registry for power output, does not automatically detect plug insertion | Partially working |
 | HDMI out | Requires USB C to be working | Not working |
 | Sensors | Gyrometer, Accelerometer, Ambient light sensor | Not working |
-| Cameras | No drivers | Not working |
+| Cameras | No drivers available currently.| Not working |
 | Iris scanner | No drivers | Not working |
 | Vibration motor |  | Not working |
 | FM Radio |  | Not working |
