@@ -63,14 +63,14 @@
 | Battery | Charging, readings | Working |
 | Side buttons | Volume control, lock/unlock/power off, camera | Working |
 | Connected standby | S0 Network connected state | Working |
-| SoC Cores | All 6 cores | Working |
+| SoC Cores | PEP core bringup doesn't work properly | Partially working |
 | Display panel | No brightness control, no color accuracy | Partially working |
 | WLAN | WiFi 2.4Ghz and 5Ghz | Not working |
 | Miracast | Receiving content, projecting content | Not working |
-| Bluetooth |  | Not working |
-| NFC | Reading, writing | Not working |
-| SD Card slot |  | Not working |
-| Cellular | No subsys, no PEP | Not working |
+| Bluetooth |  | Working |
+| NFC | Reading, writing | Working |
+| SD Card slot |  | Working |
+| Cellular | No subsys | Not working |
 | GPU |  | Not working |
 | Audio |  | Not working |
 | USB C |  | Not working |
