@@ -65,15 +65,15 @@
 | Connected standby | S0 Network connected state | Working |
 | SoC Cores | All 6 cores | Working |
 | Display panel | No brightness control, no color accuracy | Partially working |
-| WLAN | WiFi 2.4Ghz and 5Ghz, no PEP | Not working |
-| Miracast | Receiving content, projecting content, no PEP | Not working |
-| Bluetooth | No UART, no PEP | Not working |
+| WLAN | WiFi 2.4Ghz and 5Ghz | Not working |
+| Miracast | Receiving content, projecting content | Not working |
+| Bluetooth |  | Not working |
 | NFC | Reading, writing | Not working |
 | SD Card slot |  | Not working |
 | Cellular | No subsys, no PEP | Not working |
-| GPU | No PEP | Not working |
-| Audio | No subsys, no PEP | Not working |
-| USB C | No PEP | Not working |
+| GPU |  | Not working |
+| Audio |  | Not working |
+| USB C |  | Not working |
 | HDMI out | Requires USB C to be working | Not working |
 | Sensors | Gyrometer, Accelerometer, Ambient light sensor | Not working |
 | Cameras | No drivers | Not working |
