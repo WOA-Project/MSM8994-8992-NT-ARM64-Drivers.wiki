@@ -25,7 +25,7 @@ _%drive% corresponds to the drive letter of the main OS partition used for insta
 `dism /Image:%drive% /Add-Driver /Driver:battmngr-registry\Cityman /Driver:bootloader-dual /Driver:specifics-mmo /Driver:touch-lumia950 /Driver:soc-final /Driver:oeminfo-citymands /Driver:display-oled /Driver:graphics-cityman /Driver:specifics-cityman /Driver:nfc-mmo /Recurse`
 
 ### Lumia 950 Single SIM running Lumia950XlPkg:
-`dism /Image:%drive% /Add-Driver /Driver:battmngr-registry\Talkman /Driver:bootloader-dual /Driver:specifics-mmo /Driver:touch-lumia950 /Driver:soc-final /Driver:oeminfo-talkmanss /Driver:display-oled /Driver:graphics-talkman /Driver:specifics-talkman /Recurse`
+`dism /Image:%drive% /Add-Driver /Driver:battmngr-registry\Talkman /Driver:bootloader-dual /Driver:specifics-mmo /Driver:touch-lumia950 /Driver:soc-final /Driver:oeminfo-talkmanss /Driver:display-oled /Driver:graphics-talkman /Driver:specifics-talkman /Driver:nfc-mmo /Recurse`
 
 ### Lumia 950 Dual SIM running Lumia950XlPkg:
-`dism /Image:%drive% /Add-Driver /Driver:battmngr-registry\Talkman /Driver:bootloader-dual /Driver:specifics-mmo /Driver:touch-lumia950 /Driver:soc-final /Driver:oeminfo-talkmands /Driver:display-oled /Driver:graphics-talkman /Driver:specifics-talkman /Recurse`
+`dism /Image:%drive% /Add-Driver /Driver:battmngr-registry\Talkman /Driver:bootloader-dual /Driver:specifics-mmo /Driver:touch-lumia950 /Driver:soc-final /Driver:oeminfo-talkmands /Driver:display-oled /Driver:graphics-talkman /Driver:specifics-talkman /Driver:nfc-mmo /Recurse`
