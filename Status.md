@@ -42,7 +42,7 @@
 | Connected standby | S0 Network connected state | Working |
 | SoC Cores | All 8 cores | Working |
 | Display panel | Brightness control, color accuracy | Working |
-| Cellular | Data, Texts  and Calls working for all supported bands, dual sim devices may have issues with APNs | Working |
+| Cellular | Data, Texts and Calls working for all supported bands, dual sim devices may have issues with APNs | Working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | Audio | Speaker volume is locked to 100%, some output frequencies do not play | Partially working |
 | USB C | Requires manual VBus Enable in the registry for power output, does not automatically detect plug insertion | Partially working |
@@ -59,24 +59,24 @@
 |--|--|--|
 | Touch | 5 fingers max, right click support | Working |
 | GPS | Requires an internet connection to download maps data on first run | Working |
+| Miracast | Receiving content, projecting content, may not work with some OEM laptops and receivers like on mobile | Working |
+| Bluetooth | Random disconnections may happen, Windows issue | Working |
+| NFC | Reading, writing | Working |
+| SD Card slot |  | Working |
 | eMMC | All brands including Samsung, runs at HS400 speeds | Working |
 | Battery | Charging, readings | Working |
 | Side buttons | Volume control, lock/unlock/power off, camera | Working |
 | Connected standby | S0 Network connected state | Working |
-| SoC Cores | With caveats. | Working |
-| Display panel | | Working |
+| Display panel | Brightness control, color accuracy | Working |
+| Cellular | Data, Texts and Calls working for all supported bands, dual sim devices may have issues with APNs | Working |
+| SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz | Partially working |
+| GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
+| Audio | Speaker volume is locked to 100%, some output frequencies do not play | Partially working |
 | WLAN | WiFi 2.4Ghz and 5Ghz | Not working |
-| Miracast | Receiving content, projecting content | Not working |
-| Bluetooth |  | Working |
-| NFC | Reading, writing | Working |
-| SD Card slot |  | Working |
-| Cellular |  | Working |
-| GPU |  | Working |
-| Audio |  | Not working |
-| USB C |  | Not working |
+| USB C | Fails to load | Not working |
 | HDMI out | Requires USB C to be working | Not working |
 | Sensors | Gyrometer, Accelerometer, Ambient light sensor | Not working |
-| Cameras | No drivers | Not working |
+| Cameras | No drivers available currently.| Not working |
 | Iris scanner | No drivers | Not working |
 | Vibration motor |  | Not working |
 | FM Radio |  | Not working |
