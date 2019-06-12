@@ -63,7 +63,7 @@
 | Battery | Charging, readings | Working |
 | Side buttons | Volume control, lock/unlock/power off, camera | Working |
 | Connected standby | S0 Network connected state | Working |
-| SoC Cores | | Working |
+| SoC Cores | With caveats. | Working |
 | Display panel | | Working |
 | WLAN | WiFi 2.4Ghz and 5Ghz | Not working |
 | Miracast | Receiving content, projecting content | Not working |
