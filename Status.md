@@ -69,7 +69,7 @@
 | Connected standby | S0 Network connected state | Working |
 | Display panel | Brightness control, color accuracy | Working |
 | Cellular | Data, Texts and Calls working for all supported bands, dual sim devices may have issues with APNs | Working |
-| SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz | Partially working |
+| SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | Audio | Speaker volume is locked to 100%, some output frequencies do not play | Partially working |
 | WLAN | WiFi 2.4Ghz and 5Ghz | Not working |
