@@ -27,4 +27,4 @@ _(it's still possible to boot them with thor2 -mode uefiflash -mmosfile <an empt
 
 - qcipa8994 has to be modified. For this purpose, we currently use a 8998 renamed version.
 
-- The Cortex-A57 cluster is disabled because of erratas that make the OS crash in late stages of booting.
+- The Cortex-A57 cluster is disabled because of errata that make the OS crash in late stages of booting.
