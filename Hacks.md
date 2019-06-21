@@ -7,6 +7,8 @@
 - TrEE: With the UEFI used on this project, NVRAM writing code was patched, to not alter the boot order and as such semi-brick the device.
 _(it's still possible to boot them with thor2 -mode uefiflash -mmosfile <an empty WIM> even in that case, without a reflash)_
 
+- I2C, SPI: these drivers rejected ACPI resource descriptors with a version not _exactly_ equal to 1. All current ACPI compilers forcibly generate version 2 descriptors, and the spec requires that clients check descriptor versions on an "at least" basis. The drivers have been binary patched to correct this, enabling ACPI tables to be recompiled from source.
+
 - General: Qualcomm drivers included inside Windows 10 Mobile are linked _dynamically_ with the Visual C++ runtime libraries, this isn't a supported use case by default on desktop.
 
 ### GPU:
