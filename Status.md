@@ -94,7 +94,7 @@
 | Battery | Charging, readings | Working |
 | Side buttons | Volume control, lock/unlock/power off, camera | Working |
 | Connected standby | S0 Network connected state | Working |
-| Display panel | Display flipped. | Partially working |
+| Display panel | Display flipped. | Working |
 | Cellular | Data, Texts and Calls working for all supported bands, dual sim devices may have issues with APNs | Working |
 | Audio | | Working |
 | SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
