@@ -22,4 +22,6 @@
 
 [Status](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Status)
 
+[FM Radio](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/FM-Radio)
+
 [FAQ](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/FAQ)
