@@ -14,7 +14,7 @@
 
 [Installing drivers manually](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Installing-drivers-manually)
 
-[Getting started on Hapanero (Qualcomm-UEFI)](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Getting-started-on-Hapanero-(Qualcomm-UEFI))
+[Getting started on Hapanero (Qualcomm UEFI)](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Getting-started-on-Hapanero-(Qualcomm-UEFI))
 
 ***
 
