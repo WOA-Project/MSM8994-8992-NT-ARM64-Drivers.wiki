@@ -16,6 +16,8 @@ No. Inserting 2 SIM Cards at the same time will cause Cellular functionality to 
 
 ## My phone doesn't charge, what should I do?
 
+![](https://i.imgur.com/sJAJvfh.png)
+
 First, if you're charging using a wall charger, please verify that you are able to charge using a PC USB port, if that's not the case, contact us.
 
 If you are able to charge from an USB port, please make sure the charger is not quick charge compatible as it's known to cause issues currently due to broken USB C support. The issue may be fixed at a later time.
