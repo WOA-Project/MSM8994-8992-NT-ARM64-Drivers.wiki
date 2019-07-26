@@ -1,12 +1,11 @@
-**Development**
 
-[Adding a new device target](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Adding-a-new-device-target)
+**Information**
 
-[Camera (WIP)](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Camera-(WIP))
+[Status](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Status)
 
-[Hacks](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Hacks)
+[FM Radio](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/FM-Radio)
 
-[Kernel debugging](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Kernel-debugging)
+[FAQ](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/FAQ)
 
 ***
 
@@ -18,10 +17,12 @@
 
 ***
 
-**Information**
+**Development**
 
-[Status](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Status)
+[Adding a new device target](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Adding-a-new-device-target)
 
-[FM Radio](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/FM-Radio)
+[Camera (WIP)](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Camera-(WIP))
 
-[FAQ](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/FAQ)
+[Hacks](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Hacks)
+
+[Kernel debugging](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Kernel-debugging)
