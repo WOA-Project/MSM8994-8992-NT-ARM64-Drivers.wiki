@@ -1,4 +1,4 @@
-### Hapanero (Any revision):
+### Hapanero (Any revision) (RX-130):
 
 | Feature | Details | Working state |
 |--|--|--|
@@ -25,7 +25,7 @@
 | Cameras | No drivers available currently.| Not working |
 | Fingerprint scanner | No drivers | Not working |
 
-### Cityman:
+### Cityman (Lumia 950 XL):
 
 | Feature | Details | Working state |
 |--|--|--|
@@ -53,7 +53,7 @@
 | Cameras | No drivers available currently.| Not working |
 | Iris scanner | No drivers | Not working |
 
-### Talkman:
+### Talkman (Lumia 950):
 
 | Feature | Details | Working state |
 |--|--|--|
