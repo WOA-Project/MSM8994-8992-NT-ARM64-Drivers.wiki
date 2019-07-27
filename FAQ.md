@@ -21,3 +21,7 @@ No. Inserting 2 SIM Cards at the same time will cause Cellular functionality to 
 First, if you're charging using a wall charger, please verify that you are able to charge using a PC USB port, if that's not the case, contact us.
 
 If you are able to charge from an USB port, please make sure the charger is not quick charge compatible as it's known to cause issues currently due to broken USB C support. The issue may be fixed at a later time.
+
+## My Lumia 950 or Acer Liquid Jade Primo does not reboot successfully and instead gets stuck on a black screen. What should I do?
+
+This is a known issue with MSM8992 SoCs, just reboot the phone manually by pressing the power button for 15 seconds until the device vibrates.
