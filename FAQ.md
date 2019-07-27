@@ -25,3 +25,8 @@ If you are able to charge from an USB port, please make sure the charger is not 
 ## My Lumia 950 or Acer Liquid Jade Primo does not reboot successfully and instead gets stuck on a black screen. What should I do?
 
 This is a known issue with MSM8992 SoCs, just reboot the phone manually by pressing the power button for 15 seconds until the device vibrates.
+
+## My phone is warmer than usually. Is this normal?
+
+Yes it's normal. During first boot of Windows Desktop, windows will start installing OneDrive x86 and updating store applications. The MSM8992 and MSM8994 SoCs always struggled while doing these tasks even in mobile, so they'll get a bit warm. Just wait until all applications finish installing and the phone should be ok.
+
