@@ -7,6 +7,8 @@
 
 [FAQ](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/FAQ)
 
+[USB Mode Switching](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/USB-Mode-Switching)
+
 ***
 
 **Setup**
