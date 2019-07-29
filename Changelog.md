@@ -56,7 +56,7 @@
 
 - Fixing Qualcomm DirectX driver user mode component registration.
 
-- Implementing a better API for vibration and a better application allowing to specify settings per application. This would also allow application to hopefully interface with it.
+- Implementing a better API for vibration and a better application allowing to specify settings per application. This would also allow applications to hopefully interface with it.
 
 ### ⛏ Planned changes
 
