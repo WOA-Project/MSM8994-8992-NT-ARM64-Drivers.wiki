@@ -1,0 +1,1 @@
+_This page moved to_ [Q&A](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Q&A)
