@@ -3,11 +3,15 @@
 
 [Status](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Status)
 
+[Changelog](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Changelog)
+
 [FM Radio](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/FM-Radio)
 
 [FAQ](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/FAQ)
 
 [USB Mode Switching](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/USB-Mode-Switching)
+
+[Vibration Preliminary Settings](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Vibration-Preliminary-Settings)
 
 ***
 
