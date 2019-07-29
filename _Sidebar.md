@@ -7,7 +7,7 @@
 
 [FM Radio](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/FM-Radio)
 
-[FAQ](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/FAQ)
+[Q&A](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Q&A)
 
 [USB Mode Switching](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/USB-Mode-Switching)
 
