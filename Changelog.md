@@ -30,7 +30,7 @@
 
 - Optimized AudioSyncSvc in order to use much less resources on the system and thus granting better battery life.
 
-- Fixed random application installations
+- Fixed random application installations.
 
 ### 🔄 MMO vendor changes
 
