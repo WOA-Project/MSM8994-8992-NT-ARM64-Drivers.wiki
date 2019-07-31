@@ -39,6 +39,6 @@ bcdedit /store BCD /set {default} testsigning on
 
 bcdedit /store BCD /set {default} nointegritychecks on
 # 7.Reboot
-Press volum- and power key to reboot, after setup you will be in Windows 10 arm64 
+Press volume down and power key to reboot, after setup you will be in Windows 10 arm64 
 
 
