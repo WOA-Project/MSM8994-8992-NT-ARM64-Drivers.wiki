@@ -1,3 +1,4 @@
+# 0.Put your device in Mass storage mode and connect it to a computer
 # 1.Remove the old windows phone partition 
 Delete the last five partition using disk management (partition 35 36 37 38 39)
 # 2.Configure EFIESP
@@ -15,9 +16,29 @@ bcdedit /store BCD /set {18846b2c-4e4f-4504-9fcd-519f59901941} path \BootShim.ef
 
 bcdedit /store BCD /default {18846b2c-4e4f-4504-9fcd-519f59901941}
 # 3.Creat partition
-Create a 100mb FAT32 Partition and a NTFS Partition in the rest of the space
+Create a 100mb EFI Partition and 16mb MSR partition using diskpart:
+
+diskpart
+
+list disk
+
+sel disk <the disk number of the phone emmc>
+
+create part efi size=100
+
+create part msr size=16
+and a NTFS Partition in the rest of the space
 # 4.Install Windows 10 arm64
 Apply install.wim to the NTFS Partition using DISM with the following command: DISM /Apply-Image /ImageFile:E:\sources\install.wim /ApplyDir:D: /Index:1
-# 5.Set up boot and configure the 100mb FAT32 Partition
-bcdboot <drive letter of woa ntfs part>\windows /s <drive letter of fat32 100mb part> /f UEFI
+# 5.Install driver with dism
+see https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Installing-drivers-manually
+# 6.Set the device to allow system update
+access the 100mb EFI partition with CMD and goto EFI\Microsoft\boot and type the following command:
+
+bcdedit /store BCD /set {default} testsigning on
+
+bcdedit /store BCD /set {default} nointegritychecks on
+# 7.Reboot
+Press volum- and power key to reboot, after setup you will be in Windows 10 arm64 
+
 
