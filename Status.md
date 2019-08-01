@@ -70,8 +70,8 @@
 | Cellular | Data, Texts and Calls working for all supported bands, dual sim devices may have issues with APNs | Working |
 | Audio | | Working |
 | Vibration motor |  | Working |
-| SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
 | FM Radio |  | Working |
+| SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | USB C | Requires manual VBus Enable in the registry for power output, does not automatically detect plug insertion | Partially working |
 | WLAN | WiFi 2.4Ghz and 5Ghz | Not working |
