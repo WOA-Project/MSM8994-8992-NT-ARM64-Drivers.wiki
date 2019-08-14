@@ -1,3 +1,49 @@
+## Upcoming changes (branch: 1908v2_release)
+
+![](https://i.imgur.com/AQH3RrS.png)
+
+***
+
+### ➕ Desktop support additions
+
+![](https://i.imgur.com/XsrFAYA.png)
+
+- Integrated Airwaves and its service to the driver pack, Airwaves is an FM radio app that works under Windows 10 on ARM.
+
+- Integrated Chat app to the driver pack, Chat is a text (SMS only) app that works under Windows 10 on ARM.
+
+![](https://i.imgur.com/4st2LQb.png)
+
+- Integrated USB Function Mode switcher to the driver pack, it's an app to change the role of your USB port under Windows 10 on ARM.
+
+![](https://i.imgur.com/YuxGAFj.png)
+
+![](https://i.imgur.com/3gpkaFI.png)
+
+- The CellCore software components (EMB) got metadata to prevent a long device name being displayed into Windows in different places such as devices and printers and settings -> devices. Metadata was also provided for them to not show up as unknown devices
+
+- The display dock got metadata as well with a new icon (subject to change) and proper category.
+
+- The device now plays a sound when it's plugged in to indicate it is charging.
+
+***
+
+### 🔄 Desktop support changes
+
+- Tweaked the vibration motor default intensity setting to 80% intensity.
+
+- Fixed a bug where a command prompt window may display for a short while during logon.
+
+***
+
+### 🔄 General changes
+
+- Cleaned up OEM folder under Windows directory.
+
+![](https://i.imgur.com/MxTnFWV.png)
+
+- Removed non functional drivers and nulled the devices in question. This helps with battery life (especially with the Ambient light sensor driver).
+
 ## 7/29/2019 (branch: 1908_release)
 
 ![](https://i.imgur.com/nAC9agZ.png)
