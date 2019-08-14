@@ -4,6 +4,18 @@
 
 ***
 
+### 💥 Highlights
+
+- More battery life improvements.
+
+- New charging alert sound.
+
+- New bundled applications for text and radio.
+
+- Tweaked vibration motor default intensity.
+
+***
+
 ### ➕ Desktop support additions
 
 ![](https://i.imgur.com/XsrFAYA.png)
