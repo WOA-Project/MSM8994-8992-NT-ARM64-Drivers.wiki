@@ -1,4 +1,4 @@
-## Upcoming changes (branch: 1908v2_release)
+## 8/14/2019 (branch: 1908v2_release)
 
 ![](https://i.imgur.com/AQH3RrS.png)
 
