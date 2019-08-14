@@ -58,6 +58,26 @@
 
 - Removed non functional drivers and nulled the devices in question. This helps with battery life (especially with the Ambient light sensor driver).
 
+***
+
+### ⛏ Work in progress changes that did not make it into this update or are not finished
+
+- Fixing Qualcomm DirectX driver user mode component registration.
+
+- Implementing a better API for vibration and a better application allowing to specify settings per application. This would also allow applications to hopefully interface with it.
+
+***
+
+### ⛏ Planned changes
+
+- Addition of WoA Dialer as inbox.
+
+- New application to enable or disable Cellular Data and only Cellular Data.
+
+- Fix Chat double notifications in some cases.
+
+- Fix one small issue with the charging alert sound where the sound may get cut unexpectedly when the device is under load.
+
 ## 7/29/2019 (branch: 1908_release)
 
 ![](https://i.imgur.com/nAC9agZ.png)
