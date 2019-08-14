@@ -24,6 +24,8 @@
 
 - Integrated Chat app to the driver pack, Chat is a text (SMS only) app that works under Windows 10 on ARM.
 
+- Integrated Phone Tips, a new app with general information about this firmware. You can also find most of its contents in the Q&A wiki page.
+
 ![](https://i.imgur.com/4st2LQb.png)
 
 - Integrated USB Function Mode switcher to the driver pack, it's an app to change the role of your USB port under Windows 10 on ARM.
