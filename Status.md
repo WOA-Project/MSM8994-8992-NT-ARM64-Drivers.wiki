@@ -1,10 +1,12 @@
+### Upcoming release statistics
+
 * **RX-127/RX-130 (Hapanero)**: 84% working
 
 * **Lumia 950 XL (Cityman)**: 80% working
 
-* **Lumia 950 (Talkman)**: 69% working
+* **Lumia 950 (Talkman)**: 78% working
 
-* **Jade Primo**: 65% working
+* **Jade Primo**: 75% working
 
 ### Hapanero (Any revision) (RX-130):
 
