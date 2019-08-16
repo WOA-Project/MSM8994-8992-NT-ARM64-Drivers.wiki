@@ -80,7 +80,7 @@
 | Vibration motor |  | Working |
 | FM Radio |  | Working |
 | WLAN | WiFi 2.4Ghz and 5Ghz | Working (Not currently released) |
-| Miracast | | Working (Not currently released) |
+| Miracast | Receiving content, projecting content, may not work with some OEM laptops and receivers like on mobile | Working (Not currently released) |
 | SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | USB C | Requires manual VBus Enable in the registry for power output, does not automatically detect plug insertion | Partially working |
@@ -106,7 +106,7 @@
 | FM Radio |  | Working |
 | Vibration motor |  | Working |
 | WLAN | WiFi 2.4Ghz and 5Ghz | Working (Not currently released) |
-| Miracast | | Working (Not currently released) |
+| Miracast | Receiving content, projecting content, may not work with some OEM laptops and receivers like on mobile | Working (Not currently released) |
 | SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | Sensors | Gyrometer, Accelerometer, Ambient light sensor | Not working |
