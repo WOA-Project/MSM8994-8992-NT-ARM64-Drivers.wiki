@@ -21,7 +21,7 @@
 | Vibration motor |  | Working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | Audio | Speaker volume is locked to 100%, some output frequencies do not play | Partially working |
-| Sensors | Ambient light sensor and proximity sensor do not work, the other sensors do work but Windows does not recognize them, needs either a bridge or a stub. | Partially working (In upcoming release only - 1909) |
+| Sensors | Compass, Inclinometer, Orientation (Absolute), SimpleOrientationSensor working. Ambient light sensor, proximity sensor, activity sensor, pedometer sensor not working. | Partially working (Not currently released) |
 | Cameras | No drivers available currently.| Not working |
 | Fingerprint scanner | No drivers | Not working |
 
@@ -48,7 +48,7 @@
 | Vibration motor |  | Working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | USB C | Requires manual VBus Enable in the registry for power output, does not automatically detect plug insertion | Partially working |
-| Sensors | Ambient light sensor and proximity sensor do not work, the other sensors do work but Windows does not recognize them, needs either a bridge or a stub. | Partially working (In upcoming release only - 1909) |
+| Sensors | Compass, Inclinometer, Orientation (Absolute), SimpleOrientationSensor working. Ambient light sensor, proximity sensor, activity sensor, pedometer sensor not working. | Partially working (Not currently released) |
 | HDMI out | Requires USB C to be working | Not working |
 | Cameras | No drivers available currently.| Not working |
 | Iris scanner | No drivers | Not working |
@@ -74,7 +74,7 @@
 | SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | USB C | Requires manual VBus Enable in the registry for power output, does not automatically detect plug insertion | Partially working |
-| Sensors | Ambient light sensor and proximity sensor do not work, the other sensors do work but Windows does not recognize them, needs either a bridge or a stub. | Partially working (In upcoming release only - 1909) |
+| Sensors | Compass, Inclinometer, Orientation (Absolute), SimpleOrientationSensor working. Ambient light sensor, proximity sensor, activity sensor, pedometer sensor not working. | Partially working (Not currently released) |
 | WLAN | WiFi 2.4Ghz and 5Ghz | Not working |
 | Miracast | Requires WLAN to work | Not working |
 | HDMI out | Requires USB C to be working | Not working |
