@@ -79,12 +79,12 @@
 | Audio | | Working |
 | Vibration motor |  | Working |
 | FM Radio |  | Working |
+| WLAN | WiFi 2.4Ghz and 5Ghz | Working (Not currently released) |
+| Miracast | | Working (Not currently released) |
 | SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | USB C | Requires manual VBus Enable in the registry for power output, does not automatically detect plug insertion | Partially working |
 | Sensors | Compass, Inclinometer, Orientation (Absolute), SimpleOrientationSensor working. Ambient light sensor, proximity sensor, activity sensor, pedometer sensor, barometer sensor not working. | Partially working (Not currently released) |
-| WLAN | WiFi 2.4Ghz and 5Ghz | Not working |
-| Miracast | Requires WLAN to work | Not working |
 | HDMI out | Requires USB C to be working | Not working |
 | Cameras | No drivers available currently.| Not working |
 | Iris scanner | No drivers | Not working |
@@ -105,10 +105,10 @@
 | Audio | | Working |
 | FM Radio |  | Working |
 | Vibration motor |  | Working |
+| WLAN | WiFi 2.4Ghz and 5Ghz | Working (Not currently released) |
+| Miracast | | Working (Not currently released) |
 | SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
-| WLAN | WiFi 2.4Ghz and 5Ghz | Not working |
-| Miracast | Requires WLAN to work | Not working |
 | Sensors | Gyrometer, Accelerometer, Ambient light sensor | Not working |
 | Cameras | No drivers available currently.| Not working |
 | Iris scanner | No drivers | Not working |
