@@ -67,8 +67,10 @@
 
 | Feature | Details | Working state |
 |--|--|--|
+| WLAN | WiFi 2.4Ghz and 5Ghz | Working (Not currently released) |
 | Touch | 5 fingers max, right click support | Working |
 | GPS | Requires an internet connection to download maps data on first run | Working |
+| Miracast | Receiving content, projecting content, may not work with some OEM laptops and receivers like on mobile | Working (Not currently released) |
 | Bluetooth | Random disconnections may happen, Windows issue | Working |
 | NFC | Reading, writing | Working |
 | SD Card slot |  | Working |
@@ -81,8 +83,6 @@
 | Audio | | Working |
 | Vibration motor |  | Working |
 | FM Radio |  | Working |
-| WLAN | WiFi 2.4Ghz and 5Ghz | Working (Not currently released) |
-| Miracast | Receiving content, projecting content, may not work with some OEM laptops and receivers like on mobile | Working (Not currently released) |
 | SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | USB C | Requires manual VBus Enable in the registry for power output, does not automatically detect plug insertion | Partially working |
@@ -95,7 +95,9 @@
 
 | Feature | Details | Working state |
 |--|--|--|
+| WLAN | WiFi 2.4Ghz and 5Ghz | Working (Not currently released) |
 | GPS | Requires an internet connection to download maps data on first run | Working |
+| Miracast | Receiving content, projecting content, may not work with some OEM laptops and receivers like on mobile | Working (Not currently released) |
 | Bluetooth | Random disconnections may happen, Windows issue | Working |
 | SD Card slot |  | Working |
 | eMMC | All brands including Samsung, runs at HS400 speeds | Working |
@@ -107,8 +109,6 @@
 | Audio | | Working |
 | FM Radio |  | Working |
 | Vibration motor |  | Working |
-| WLAN | WiFi 2.4Ghz and 5Ghz | Working (Not currently released) |
-| Miracast | Receiving content, projecting content, may not work with some OEM laptops and receivers like on mobile | Working (Not currently released) |
 | SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | Sensors | Gyrometer, Accelerometer, Ambient light sensor | Not working |
