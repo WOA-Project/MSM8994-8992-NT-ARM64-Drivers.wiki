@@ -20,11 +20,10 @@ _%drive% corresponds to the drive letter of the main OS partition used for insta
 `cd configurations`
 
 ### Hapanero EB2 running Lumia950XlPkg:
-`dism /Image:%drive% /Add-Driver /Driver:bootloader-dual /Driver:specifics-mmo /Driver:soc-final /Driver:specifics-hapanero /Recurse`
+`dism /Image:%drive% /Add-Driver /Driver:specifics-mmo /Driver:soc-final /Driver:specifics-hapanero /Recurse`
 
 ### Lumia 950 XL running Lumia950XlPkg:
-`dism /Image:%drive% /Add-Driver /Driver:bootloader-dual /Driver:specifics-mmo /Driver:soc-final /Driver:display-oled
- /Driver:specifics-cityman /Recurse`
+`dism /Image:%drive% /Add-Driver /Driver:specifics-mmo /Driver:soc-final /Driver:specifics-cityman /Recurse`
 
 ### Lumia 950 running Lumia950XlPkg:
-`dism /Image:%drive% /Add-Driver /Driver:bootloader-dual /Driver:specifics-mmo /Driver:soc-final /Driver:display-oled /Driver:specifics-talkman /Recurse`
+`dism /Image:%drive% /Add-Driver /Driver:specifics-mmo /Driver:soc-final /Driver:specifics-talkman /Recurse`
