@@ -15,7 +15,7 @@ _(it's still possible to boot them with thor2 -mode uefiflash -mmosfile <an empt
 
 - ACPI tables were patched in the UEFI used as a part of the project to not consider the Adreno GPU as a VGA-compatible device. This allows skipping WHQL checks.
 
-- Note that the GPU driver user-mode components depends on the VS2013 ARM64 redistribuables. 
+- Note that the GPU driver user-mode components depend on the VS2013 ARM64 redistributables. 
 
 ### Cellular:
 
