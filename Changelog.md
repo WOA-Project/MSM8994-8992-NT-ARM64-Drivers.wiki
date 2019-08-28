@@ -50,6 +50,8 @@ Thumbnail not specified
 
 - Added customizations for Tablet mode, the device will now remember the last mode you used
 
+- Enabled by default touch keyboard in Desktop mode when a hardware keyboard isn't connected
+
 - The device display will now dim after 30 seconds, turn off after 1 min, and immediately enter connected standby
 
 ***
