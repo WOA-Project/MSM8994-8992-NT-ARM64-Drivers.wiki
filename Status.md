@@ -1,4 +1,4 @@
-### Upcoming release statistics
+### Statistics
 
 * **RX-127/RX-130 (Hapanero)**: 84% working
 
@@ -31,7 +31,7 @@
 | Vibration motor |  | Working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | Audio | Speaker volume is locked to 100%, some output frequencies do not play | Partially working |
-| Sensors | Compass, Inclinometer, Orientation (Absolute), SimpleOrientationSensor working. Ambient light sensor, proximity sensor, activity sensor, pedometer sensor, barometer sensor not working. | Partially working (Not currently released) |
+| Sensors | Compass, Inclinometer, Orientation (Absolute), SimpleOrientationSensor working. Ambient light sensor, proximity sensor, activity sensor, pedometer sensor, barometer sensor not working. | Partially working |
 | Cameras | No drivers available currently.| Not working |
 | Fingerprint scanner | No drivers | Not working |
 
@@ -58,7 +58,7 @@
 | Vibration motor |  | Working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | USB C | Requires manual VBus Enable in the registry for power output, does not automatically detect plug insertion | Partially working |
-| Sensors | Compass, Inclinometer, Orientation (Absolute), SimpleOrientationSensor working. Ambient light sensor, proximity sensor, activity sensor, pedometer sensor, barometer sensor not working. | Partially working (Not currently released) |
+| Sensors | Compass, Inclinometer, Orientation (Absolute), SimpleOrientationSensor working. Ambient light sensor, proximity sensor, activity sensor, pedometer sensor, barometer sensor not working. | Partially working |
 | HDMI out | Requires USB C to be working | Not working |
 | Cameras | No drivers available currently.| Not working |
 | Iris scanner | No drivers | Not working |
@@ -67,7 +67,7 @@
 
 | Feature | Details | Working state |
 |--|--|--|
-| WLAN | WiFi 2.4Ghz and 5Ghz | Working (Not currently released) |
+| WLAN | WiFi 2.4Ghz and 5Ghz | Working |
 | Touch | 5 fingers max, right click support | Working |
 | GPS | Requires an internet connection to download maps data on first run | Working |
 | Miracast | Receiving content, projecting content, may not work with some OEM laptops and receivers like on mobile | Working (Not currently released) |
@@ -86,7 +86,7 @@
 | SoC Cores | With caveats (The 2 A57 cores do not work, all other cores are locked at around 560 MHz) | Partially working |
 | GPU | ARM64, ARM32 Direct X support only for now, artefacts & UMD crashes too | Partially working |
 | USB C | Requires manual VBus Enable in the registry for power output, does not automatically detect plug insertion | Partially working |
-| Sensors | Compass, Inclinometer, Orientation (Absolute), SimpleOrientationSensor working. Ambient light sensor, proximity sensor, activity sensor, pedometer sensor, barometer sensor not working. | Partially working (Not currently released) |
+| Sensors | Compass, Inclinometer, Orientation (Absolute), SimpleOrientationSensor working. Ambient light sensor, proximity sensor, activity sensor, pedometer sensor, barometer sensor not working. | Partially working |
 | HDMI out | Requires USB C to be working | Not working |
 | Cameras | No drivers available currently.| Not working |
 | Iris scanner | No drivers | Not working |
@@ -95,7 +95,7 @@
 
 | Feature | Details | Working state |
 |--|--|--|
-| WLAN | WiFi 2.4Ghz and 5Ghz | Working (Not currently released) |
+| WLAN | WiFi 2.4Ghz and 5Ghz | Working |
 | GPS | Requires an internet connection to download maps data on first run | Working |
 | Miracast | Receiving content, projecting content, may not work with some OEM laptops and receivers like on mobile | Working (Not currently released) |
 | Bluetooth | Random disconnections may happen, Windows issue | Working |
