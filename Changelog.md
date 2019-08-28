@@ -16,9 +16,9 @@ Thumbnail not specified
 
 - Side interaction (some prototypes only)
 
-- General updates and bug fixes
-
 - WLAN bring up on Lumia 950 (non XL)
+
+- General updates and bug fixes
 
 ***
 
