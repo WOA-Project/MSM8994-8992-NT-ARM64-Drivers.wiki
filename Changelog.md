@@ -86,6 +86,8 @@ Thumbnail not specified
 
 - Single SIMs are now automatically detected and their secondary broadband adapter is nulled as consequence
 
+- Fixed an issue where the charging notification sound wouldn't play properly
+
 ***
 
 ### 🔄 SoC support changes
