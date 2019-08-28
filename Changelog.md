@@ -98,6 +98,8 @@ Thumbnail not specified
 
 - Updated Lumia USB C driver
 
+- Devices are now treated as tablets, instead of Laptops
+
 ## 8/14/2019 (branch: 1908v2_release)
 
 ![](https://i.imgur.com/AQH3RrS.png)
