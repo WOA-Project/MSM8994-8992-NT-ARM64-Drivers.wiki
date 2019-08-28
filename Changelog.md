@@ -1,3 +1,103 @@
+## 8/XX/2019 (branch: 1909_release) (Upcoming release)
+
+Thumbnail not specified
+
+***
+
+### 💥 Highlights
+
+- Thermals improvements
+
+- Connected Standby improvements
+
+- Battery life improvements
+
+- Auto rotation (second party)
+
+- Side interaction (some prototypes only)
+
+- General updates and bug fixes
+
+- WLAN bring up on Lumia 950 (non XL)
+
+***
+
+### ➕ Desktop support additions
+
+- Added FM radio signal status (Airwaves)
+
+- Added auto rotation tool to enable the auto rotation feature on Lumia devices
+
+- Added WoA Dialer as inbox
+
+- Added notifications on first boot to notify when the installation process is really finished
+
+- Added correct processor power management configuration for MSM8992 and MSM8994, this fixes most power related problems, heat, connected standby
+
+***
+
+### ➕ MMO support additions
+
+- Added MMO sensor driver, most sensors now work properly.
+
+- Added MMO DAC driver
+
+- Added Grip drivers (for prototype devices only)
+
+- Added power management configuration
+
+- Added Modem multivariant provisioning data
+
+- Added customizations for Tablet mode, the device will now remember the last mode you used
+
+- The device display will now dim after 30 seconds, turn off after 1 min, and immediately enter connected standby
+
+***
+
+### ➕ 8992 support additions
+
+- Added WLAN support to 8992
+
+***
+
+### ➖ SoC support removals
+
+- Removed power estimation engine packages which were broken
+
+***
+
+### ➖ MMO support removals
+
+- Removed ALS driver, which caused issues during sleep
+
+***
+
+### 🔄 Desktop support changes
+
+- Fixed double notification issue (Chat)
+
+- Fixed FM radio service crashing during boot (Airwaves)
+
+- Adjusted vibration motor default intensity to 80%
+
+- Fixed an issue where a console window would show during boot time
+
+- Single SIMs are now automatically detected and their secondary broadband adapter is nulled as consequence
+
+***
+
+### 🔄 SoC support changes
+
+- Several updates have been made to battery, WLAN, cellular, power, subsystem, RIL stacks/drivers to improve reliability
+
+***
+
+### 🔄 MMO support changes
+
+- Fixed an issue with the Lumia 950 (non XL) information
+
+- Updated Lumia USB C driver
+
 ## 8/14/2019 (branch: 1908v2_release)
 
 ![](https://i.imgur.com/AQH3RrS.png)
