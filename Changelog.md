@@ -1,6 +1,6 @@
-## 8/XX/2019 (branch: 1909_release) (Upcoming release)
+## 8/29/2019 (branch: 1909_release) (Upcoming release)
 
-Thumbnail not specified
+![](https://i.imgur.com/IWQEFEn.png)
 
 ***
 
