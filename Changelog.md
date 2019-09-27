@@ -1,3 +1,33 @@
+## X/XX/2019 (branch: 1910_release)
+
+Image gallery: https://imgur.com/a/M14gYr1
+
+### 🔄 Changes
+
+- Improved processor utilization by backporting Windows Phone Resource Manager policies (thanks Tourniquet)
+
+- Improved battery support from battery manager
+
+- Improved vibration settings app
+
+### ➕ Additions
+
+- Brought up more sensors on Lumia devices
+
+- Added automatic brightness support
+
+- Added color profile application and color profile support in the settings app for Lumia devices
+
+- Added preliminary night light support (thanks Abdel)
+
+- Added driver pack version to Advanced Info app
+
+### ⛏ Fixes
+
+- Addressed an issue where calls couldn't be accepted
+
+- Addressed an issue with the cellular advanced settings page not opening (this fix is a workaround/hack that may get undone by Windows Updates)
+
 ## 8/29/2019 (branch: 1909_release)
 
 ![](https://i.imgur.com/IWQEFEn.png)
