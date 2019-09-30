@@ -1,4 +1,4 @@
-## X/XX/2019 (branch: 1910_release)
+## 9/30/2019 (branch: 1910_release)
 
 Image gallery: https://imgur.com/a/M14gYr1
 
